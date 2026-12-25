@@ -1,5 +1,3 @@
-package org.example
-
 import data.datasource.CaesarCipherDataSource
 import data.repository.CaesarCipherRepositoryImpl
 import domain.usecase.DecryptTextUseCase
