@@ -6,10 +6,7 @@ The Caesar cipher in Kotlin, in a small console project with a clean architectur
 
 The **Caesar cipher** moves each letter a fixed number of places through the alphabet, and starts again at A after Z. With a shift of 3, `A` becomes `D` and `Z` becomes `C`. Moving back by the same number decrypts the text. There are only 25 useful shifts, so it is good for learning and useless for secrets.
 
-```text
-Encrypted: Gnlybe Fjvsg
-Decrypted: Taylor Swift
-```
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of ./gradlew -q run">
 
 Only the letters A to Z move. Case, spaces, digits and letters such as ü stay as they are.
 
